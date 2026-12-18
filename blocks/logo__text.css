@@ -1,0 +1,11 @@
+.logo__text {
+  width: 255px;
+  margin-top: 22px;
+}
+
+@media (max-width: 544px) {
+  .logo__text {
+    width: 189px;
+    margin-top: 16px;
+  }
+}

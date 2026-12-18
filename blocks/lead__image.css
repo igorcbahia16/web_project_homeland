@@ -1,0 +1,18 @@
+.lead__image {
+  width: 100%;
+  max-width: 984px;
+  height: auto;
+  margin-top: 64px;
+}
+
+@media (max-width: 1024px) {
+  .lead__image {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 544px) {
+  .lead__image {
+    margin-top: 40px;
+  }
+}

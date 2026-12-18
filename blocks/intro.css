@@ -1,0 +1,20 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  max-width: 984px;
+  margin: 92px auto 0;
+}
+
+@media (max-width: 1024px) {
+  .intro {
+    margin-top: 90px;
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 544px) {
+  .intro {
+    margin-top: 64px;
+    padding: 0 16px;
+  }
+}

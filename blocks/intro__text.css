@@ -1,0 +1,19 @@
+.intro__text {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.42;
+  margin: 40px 0 0;
+  max-width: 738px;
+}
+@media (max-width: 1024px) {
+  .intro__text {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 544px) {
+  .intro__text {
+    line-height: 1.25;
+    margin-top: 40px;
+  }
+}

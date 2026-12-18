@@ -1,0 +1,16 @@
+.footer {
+  max-width: 984px;
+  margin: 0 auto;
+  padding: 92px 0 24px;
+}
+@media (max-width: 1024px) {
+  .footer {
+    padding-top: 88px;
+  }
+}
+
+@media (max-width: 544px) {
+  .footer {
+    padding-top: 64px;
+  }
+}

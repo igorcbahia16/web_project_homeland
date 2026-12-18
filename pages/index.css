@@ -1,0 +1,17 @@
+@import url("../vendor/normalize.css");
+@import url("../vendor/fonts.css");
+@import url("../blocks/page.css");
+@import url("../blocks/logo.css");
+@import url("../blocks/logo__image.css");
+@import url("../blocks/logo__text.css");
+@import url("../blocks/lead.css");
+@import url("../blocks/lead__title.css");
+@import url("../blocks/lead__subtitle.css");
+@import url("../blocks/lead__image.css");
+@import url("../blocks/intro.css");
+@import url("../blocks/intro__title.css");
+@import url("../blocks/intro__text.css");
+@import url("../blocks/intro__text_type_author.css");
+@import url("../blocks/intro__text_type_description.css");
+@import url("../blocks/footer.css");
+@import url("../blocks/footer__copyright.css");

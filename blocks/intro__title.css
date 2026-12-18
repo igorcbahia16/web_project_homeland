@@ -1,0 +1,22 @@
+.intro__title {
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.07;
+  margin: 0;
+  max-width: 830px;
+}
+
+@media (max-width: 1024px) {
+  .intro__title {
+    font-size: 45px;
+    line-height: 1.09;
+    max-width: 707px;
+  }
+}
+
+@media (max-width: 544px) {
+  .intro__title {
+    font-size: 32px;
+    line-height: 1.09;
+  }
+}
